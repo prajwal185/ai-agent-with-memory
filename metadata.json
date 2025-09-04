@@ -1,0 +1,7 @@
+{
+  "name": "AI Agent with Memory",
+  "description": "A voice and text-enabled AI assistant that remembers conversation history, providing a continuous and contextual interaction experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
